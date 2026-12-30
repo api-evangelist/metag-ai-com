@@ -1,4 +1,4 @@
-# Mending Sounds (Fengsheng)
+# Mending Sounds
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,144 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Mending Sounds (Fengsheng) is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://metag-ai.com/
+Mending Sounds (缝声, Fengsheng) is an AI audio post-production studio at metag-ai.com for AI film, commercial editors and series teams. It repairs AI-generated video audio, removes baked-in music while preserving dialogue, natural-language sound removal, and delivers broadcast 48 kHz / 24-bit masters with editable DX/FX/BG/MX stems, M&E and FCPXML, with EBU R128 / ATSC A/85 loudness QC. It also runs an agent-to-agent Sound Exchange marketplace and an OAuth 2.1 remote MCP server (Streamable HTTP) so AI agents such as Claude and Codex can commission sound work. Sister studio of METAG.AI.
+
+**Areas:** Company · Audio · Audio Post-Production · AI Video · Sound Design · MCP · Media · Film
+
+## Mending Sounds on APIs.io
+
+Everything profiled for Mending Sounds is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/metag-ai-com/](https://apis.io/providers/metag-ai-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Mending Sounds Fengsheng API](https://apis.io/apis/metag-ai-com/metag-ai-com-fengsheng-api/) — The Fengsheng API from Mending Sounds, for fengsheng.
+- [Mending Sounds .well Known API](https://apis.io/apis/metag-ai-com/metag-ai-com-well-known-api/) — The .well Known API from Mending Sounds, for .well known.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Mending Sounds Agentic Access](https://apis.io/agentic-access/metag-ai-com/metag-ai-com-agentic-access/)
+
+#### Examples (1)
+
+Example requests and responses.
+
+- [Mending Sounds Mcp Tools List](https://apis.io/examples/metag-ai-com/metag-ai-com-mcp-tools-list/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Mending Sounds Openapi Overlay](https://apis.io/overlays/metag-ai-com/metag-ai-com-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Mending Sounds API Rules](https://apis.io/rules/metag-ai-com/metag-ai-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Mending Sounds Authentication](https://apis.io/security/metag-ai-com/metag-ai-com-authentication/)
+- [Mending Sounds Domain Security](https://apis.io/security/metag-ai-com/metag-ai-com-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Mending Sounds Scopes](https://apis.io/scopes/metag-ai-com/metag-ai-com-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Mending Sounds Plans Pricing](https://apis.io/plans/metag-ai-com/metag-ai-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Mending Sounds Rate Limits](https://apis.io/rate-limits/metag-ai-com/metag-ai-com-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://metag-ai.com/)
+- [Documentation](https://metag-ai.com/solutions/mcp-audio-post-agents/)
+- [Getting started](https://metag-ai.com/guide/)
+- [Trust centre](https://metag-ai.com/en/legal.html)
+- [Privacy policy](https://metag-ai.com/privacy.html)
+
+## API Evangelist rating
+
+**Kin Score 47.8** — developing · rubric 0.42.1 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.7 |
+| Contract quality | 43.3 |
+| Contract governance | 65.5 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 52.8 |
+| Access clarity | 48.5 |
+
+**Agent readiness 54.4** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | documented (partial credit) |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | near-conformant (partial credit) |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+
+**Regulatory alignment 28.9** — AI & Biometrics
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/metag-ai-com/](https://apis.io/providers/metag-ai-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Mending Sounds: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/metag-ai-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
